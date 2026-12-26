@@ -1,7 +1,7 @@
 
 # agentsmith
 
-**DNS-driven Attack Surface Mapper**
+**DNS-driven Attack Surface Researcher**
 
 `agentsmith` is a passive DNS-driven attack surface mapping tool written in Rust.
 
@@ -123,7 +123,7 @@ Or execute the release binary:
 ▄▀█ █▀▀ █▀▀ █▄░█ ▀█▀   █▀ █▀▄▀█ █ ▀█▀ █░█
 █▀█ █▄█ ██▄ █░▀█ ░█░   ▄█ █░▀░█ █ ░█░ █▀█
 
-DNS-driven Attack Surface Mapper
+DNS-driven Researcher
 
 [*] Target: example.com
 [*] Initializing DNS resolver...
